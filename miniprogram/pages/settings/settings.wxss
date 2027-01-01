@@ -1,0 +1,68 @@
+.settings-card,
+.notice-card {
+  padding: 32rpx;
+  border-radius: 22rpx;
+  background: #fffdf8;
+}
+
+.settings-title {
+  font-size: 42rpx;
+  font-weight: 700;
+}
+
+.settings-desc {
+  margin-top: 16rpx;
+  color: #5f655f;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 34rpx;
+  padding: 24rpx 0;
+  border-top: 1rpx solid #eee7d9;
+  border-bottom: 1rpx solid #eee7d9;
+}
+
+.setting-label {
+  font-size: 29rpx;
+  font-weight: 600;
+}
+
+.setting-value {
+  margin-top: 6rpx;
+  color: #746f66;
+  font-size: 26rpx;
+}
+
+.picker-button {
+  padding: 12rpx 22rpx;
+  border-radius: 999rpx;
+  background: #edf6ef;
+  color: #167a4a;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.subscribe-button {
+  margin: 24rpx 0 0;
+}
+
+.notice-card {
+  margin-top: 28rpx;
+}
+
+.notice-title {
+  margin-bottom: 14rpx;
+  font-size: 31rpx;
+  font-weight: 700;
+}
+
+.notice-line {
+  color: #65533a;
+  font-size: 27rpx;
+  line-height: 1.8;
+}

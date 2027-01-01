@@ -1,0 +1,34 @@
+name: Daily Recipe WeChat Push (optional)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:00 UTC = 08:00 Asia/Shanghai.
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    if: github.event_name == 'workflow_dispatch' || vars.ENABLE_WECHAT_PUSH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Send WeChat test-account message
+        env:
+          WECHAT_TEST_APP_ID: ${{ secrets.WECHAT_TEST_APP_ID }}
+          WECHAT_TEST_APP_SECRET: ${{ secrets.WECHAT_TEST_APP_SECRET }}
+          WECHAT_TEST_OPENIDS: ${{ secrets.WECHAT_TEST_OPENIDS }}
+          WECHAT_TEST_TEMPLATE_ID: ${{ secrets.WECHAT_TEST_TEMPLATE_ID }}
+          WECHAT_TARGET_URL: ${{ secrets.WECHAT_TARGET_URL }}
+        run: node scripts/send-wechat-test-message.js

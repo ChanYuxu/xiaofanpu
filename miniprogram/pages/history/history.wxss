@@ -1,0 +1,116 @@
+.summary-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1.35fr;
+  gap: 16rpx;
+  padding: 30rpx;
+  border-radius: 22rpx;
+  background: #fffdf8;
+}
+
+.summary-label {
+  color: #746f66;
+  font-size: 24rpx;
+}
+
+.summary-number {
+  margin-top: 10rpx;
+  color: #167a4a;
+  font-size: 48rpx;
+  font-weight: 750;
+  line-height: 1;
+}
+
+.summary-name {
+  margin-top: 12rpx;
+  color: #2f332f;
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.empty-card {
+  margin-top: 30rpx;
+  padding: 34rpx;
+  border-radius: 18rpx;
+  background: #fffdf8;
+}
+
+.empty-title {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.empty-text {
+  margin-top: 12rpx;
+  color: #746f66;
+  font-size: 27rpx;
+  line-height: 1.55;
+}
+
+.section {
+  margin-top: 38rpx;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18rpx;
+}
+
+.section-title {
+  margin-bottom: 18rpx;
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.section-head .section-title {
+  margin-bottom: 0;
+}
+
+.text-button {
+  margin: 0;
+  padding: 0 18rpx;
+  border: 0;
+  color: #c2410c;
+  background: transparent;
+  font-size: 26rpx;
+  line-height: 56rpx;
+}
+
+.text-button::after {
+  border: 0;
+}
+
+.freq-row,
+.log-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22rpx;
+  margin-bottom: 16rpx;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background: #fffdf8;
+}
+
+.freq-name,
+.log-name {
+  font-size: 30rpx;
+  font-weight: 650;
+}
+
+.freq-date,
+.log-date {
+  margin-top: 8rpx;
+  color: #746f66;
+  font-size: 25rpx;
+}
+
+.freq-count,
+.log-meta {
+  flex: 0 0 auto;
+  color: #167a4a;
+  font-size: 27rpx;
+  font-weight: 700;
+}

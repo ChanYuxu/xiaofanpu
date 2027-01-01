@@ -1,0 +1,18 @@
+<view class="page-shell">
+  <view class="settings-card">
+    <view class="settings-title">免费自用推送</view>
+    <view class="settings-desc">本项目改用公众号接口测试号发送微信模板消息。小程序只负责看菜谱，定时推送由 GitHub Actions 每天 08:00 自动执行。</view>
+
+    <button class="primary-button subscribe-button" bindtap="copyTemplate">复制测试模板</button>
+    <button class="secondary-button subscribe-button" bindtap="copySecrets">复制 Secrets 名称</button>
+  </view>
+
+  <view class="notice-card">
+    <view class="notice-title">配置步骤</view>
+    <view class="notice-line">1. 打开微信公众平台接口测试号</view>
+    <view class="notice-line">2. 用自己的微信扫码关注，记录 openid</view>
+    <view class="notice-line">3. 添加测试模板，记录模板 ID</view>
+    <view class="notice-line">4. 在 GitHub Secrets 填入 appID、appsecret、openid 和模板 ID</view>
+    <view class="notice-line">5. Actions 会按北京时间 08:00 推送</view>
+  </view>
+</view>

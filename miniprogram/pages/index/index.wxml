@@ -1,0 +1,41 @@
+<view class="page-shell">
+  <view class="today-panel">
+    <view class="date-line">{{todayText}}</view>
+    <view class="title">今天吃 {{recipe.name}}</view>
+    <view class="summary">{{recipe.summary}}</view>
+    <view class="meta-row">
+      <view class="meta-item">{{recipe.cookTime}}</view>
+      <view class="meta-item">{{recipe.difficulty}}</view>
+      <view class="meta-item">{{recipe.servings}}</view>
+    </view>
+  </view>
+
+  <view class="action-row">
+    <button class="primary-button action-button" bindtap="markCooked">今天做了</button>
+    <button class="secondary-button action-button" bindtap="shuffleRecipe">换一道</button>
+  </view>
+  <button class="link-button" bindtap="openSettings">测试号推送配置</button>
+
+  <view class="section">
+    <view class="section-title">推荐理由</view>
+    <view class="tag-row">
+      <block wx:for="{{recipe.tags}}" wx:key="*this">
+        <text class="tag">{{item}}</text>
+      </block>
+    </view>
+    <view class="tip-card">{{recipe.tip}}</view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">最近菜谱</view>
+    <block wx:for="{{recipes}}" wx:key="id">
+      <view class="recipe-row" bindtap="openRecipe" data-id="{{item.id}}">
+        <view>
+          <view class="recipe-name">{{item.name}}</view>
+          <view class="recipe-desc">{{item.summary}}</view>
+        </view>
+        <view class="recipe-time">{{item.cookTime}}</view>
+      </view>
+    </block>
+  </view>
+</view>

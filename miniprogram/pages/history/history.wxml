@@ -1,0 +1,54 @@
+<view class="page-shell">
+  <view class="summary-panel">
+    <view>
+      <view class="summary-label">做饭天数</view>
+      <view class="summary-number">{{cookDayCount}}</view>
+    </view>
+    <view>
+      <view class="summary-label">累计做菜</view>
+      <view class="summary-number">{{totalCount}}</view>
+    </view>
+    <view>
+      <view class="summary-label">不同菜品</view>
+      <view class="summary-number">{{dishCount}}</view>
+    </view>
+    <view>
+      <view class="summary-label">最常做</view>
+      <view class="summary-name">{{topRecipe ? topRecipe.recipeName : '暂无'}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{!totalCount}}" class="empty-card">
+    <view class="empty-title">还没有记录</view>
+    <view class="empty-text">在今日推荐或菜谱详情里点“今天做了”，这里会自动统计频率。</view>
+  </view>
+
+  <view wx:if="{{frequencyList.length}}" class="section">
+    <view class="section-head">
+      <view class="section-title">菜品频率</view>
+      <button class="text-button" bindtap="clearAll">清空</button>
+    </view>
+    <block wx:for="{{frequencyList}}" wx:key="recipeId">
+      <view class="freq-row">
+        <view>
+          <view class="freq-name">{{item.recipeName}}</view>
+          <view class="freq-date">最近：{{item.lastDate}}</view>
+        </view>
+        <view class="freq-count">{{item.count}} 次</view>
+      </view>
+    </block>
+  </view>
+
+  <view wx:if="{{recentLogs.length}}" class="section">
+    <view class="section-title">最近记录</view>
+    <block wx:for="{{recentLogs}}" wx:key="id">
+      <view class="log-row">
+        <view>
+          <view class="log-date">{{item.dateKey}}</view>
+          <view class="log-name">{{item.recipeName}}</view>
+        </view>
+        <view class="log-meta">{{item.cookTime}}</view>
+      </view>
+    </block>
+  </view>
+</view>

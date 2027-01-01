@@ -1,0 +1,38 @@
+page {
+  min-height: 100vh;
+  background: #f8f5ef;
+  color: #2f332f;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.page-shell {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 28rpx 28rpx 48rpx;
+}
+
+.muted {
+  color: #746f66;
+}
+
+.primary-button,
+.secondary-button {
+  height: 88rpx;
+  border-radius: 16rpx;
+  font-size: 30rpx;
+  line-height: 88rpx;
+}
+
+.primary-button {
+  color: #ffffff;
+  background: #167a4a;
+}
+
+.secondary-button {
+  color: #167a4a;
+  background: #edf6ef;
+}

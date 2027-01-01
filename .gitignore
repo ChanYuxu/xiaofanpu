@@ -1,0 +1,54 @@
+node_modules/
+miniprogram_npm/
+project.private.config.json
+.DS_Store
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.p12
+*.key
+*.pfx
+*.kdbx
+key.properties
+keystore.properties
+google-services.json
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite*
+*.zip
+*.bak
+*.hprof
+*.iml
+.vscode/
+.idea/
+*.local.toml
+*.local.json
+*.keystore
+*.jks
+
+# Android / Android Studio
+android-app/.idea/
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/install-apk/
+android-app/安装包/
+
+# Release artifacts
+install-apk/
+安装包/
+*.apk
+*.aab
+
+# Cloudflare
+cloudflare/node_modules/
+cloudflare/.wrangler/
+cloudflare/.dev.vars

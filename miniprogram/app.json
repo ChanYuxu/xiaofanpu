@@ -1,0 +1,35 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/history/history",
+    "pages/settings/settings"
+  ],
+  "window": {
+    "navigationBarTitleText": "今日家常菜",
+    "navigationBarBackgroundColor": "#f8f5ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f8f5ef"
+  },
+  "tabBar": {
+    "color": "#746f66",
+    "selectedColor": "#167a4a",
+    "backgroundColor": "#fffdf8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "今日"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "text": "记录"
+      },
+      {
+        "pagePath": "pages/settings/settings",
+        "text": "推送"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

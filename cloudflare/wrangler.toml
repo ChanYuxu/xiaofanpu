@@ -1,0 +1,12 @@
+name = "xiaofanpu-api"
+main = "src/worker.js"
+compatibility_date = "2026-06-17"
+
+[vars]
+# Set a real token with: wrangler secret put API_TOKEN
+APP_NAME = "小饭谱"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "xiaofanpu"
+database_id = "replace-with-your-d1-database-id"

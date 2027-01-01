@@ -1,0 +1,31 @@
+<view class="page-shell">
+  <view class="detail-head">
+    <view class="detail-title">{{recipe.name}}</view>
+    <view class="detail-summary">{{recipe.summary}}</view>
+    <view class="meta-row">
+      <text>{{recipe.cookTime}}</text>
+      <text>{{recipe.difficulty}}</text>
+      <text>{{recipe.servings}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">食材</view>
+    <block wx:for="{{recipe.ingredients}}" wx:key="*this">
+      <view class="ingredient-row">{{item}}</view>
+    </block>
+  </view>
+
+  <view class="section">
+    <view class="section-title">步骤</view>
+    <block wx:for="{{recipe.steps}}" wx:key="*this">
+      <view class="step-row">
+        <view class="step-index">{{index + 1}}</view>
+        <view class="step-text">{{item}}</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="tip-card">{{recipe.tip}}</view>
+  <button class="primary-button cook-button" bindtap="markCooked">今天做了</button>
+</view>
